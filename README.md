@@ -1,7 +1,6 @@
 # test-data-factory
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-test-data-factory)](https://pypi.org/project/trysac-test-data-factory/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-test-data-factory)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u291-test-data-factory/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u291-test-data-factory/actions/workflows/ci.yml)
 
 Typed test data factories for Python dataclasses: values inferred from type hints, seeded and reproducible across Python versions, with sequences, lazy fields and ranges
@@ -12,10 +11,12 @@ Tests build domain objects by hand with copy-pasted literals, so every new requi
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-test-data-factory
+pip install "git+https://github.com/Trysac/u291-test-data-factory"
 # or
-uv add trysac-test-data-factory
+uv add "git+https://github.com/Trysac/u291-test-data-factory"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies (standard library only).
